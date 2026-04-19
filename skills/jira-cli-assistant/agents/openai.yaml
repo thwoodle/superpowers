@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jira CLI Assistant"
+  short_description: "Fetch Jira info and create issues via CLI"
+  default_prompt: "Use $jira-cli-assistant to find issue details or create a Jira ticket from my request."

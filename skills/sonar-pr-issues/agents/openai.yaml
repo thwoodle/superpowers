@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sonar PR Issues"
+  short_description: "Check Sonar PR gate failures and issue details"
+  default_prompt: "Query Sonar for a PR branch and summarize quality gate failures, new-code issues, and actionable file/rule findings."
