@@ -90,6 +90,8 @@ skills/
 - Code patterns (< 50 lines)
 - Everything else
 
+**Path portability:** Reference skill helpers with relative paths, `$CODEX_HOME`, `$HOME`, or other environment variables. Do not hard-code machine-specific absolute paths such as `/Users/name/...`.
+
 ## SKILL.md Structure
 
 **Frontmatter (YAML):**
